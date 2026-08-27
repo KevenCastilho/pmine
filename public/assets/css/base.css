@@ -1,0 +1,132 @@
+/* ===== BASE CSS =====
+   Paleta inspirada em Minecraft
+   Verde grama: #3c9a3c
+   Verde escuro: #2e6b2e
+   Marrom madeira: #6b4f2e
+   Cinza pedra: #3a3a3a
+   Cinza claro: #d9d9d9
+   Bege areia: #e0c097
+*/
+
+/* Body global */
+body {
+	background-color: #2e2e2e;
+	/* cinza pedra */
+	color: #d9d9d9;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+	/* Layout fixo com scroll apenas no conteúdo */
+	display: flex;
+	flex-direction: column;
+	height: 100vh;
+	overflow: hidden;
+}
+
+.text-muted{
+	color: rgb(var(--bs-success-rgb)) !important;
+}
+
+/* Navbar */
+.navbar {
+	background: linear-gradient(90deg, #2e6b2e, #3c9a3c);
+	flex-shrink: 0;
+	/* não encolhe */
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .dropdown-toggle {
+	color: #fff !important;
+}
+
+.navbar .dropdown-menu {
+	background-color: #3a3a3a;
+}
+
+.navbar .dropdown-item {
+	color: #d9d9d9;
+}
+
+.navbar .dropdown-item:hover {
+	background-color: #2e6b2e;
+	color: #fff;
+}
+
+/* Conteúdo principal */
+.content {
+	margin-left: 220px;
+	transition: margin-left 0.3s ease;
+	display: flex;
+	flex-direction: column;
+	height: 100vh;
+	overflow: hidden;
+}
+
+.content-body {
+	flex: 1 1 auto;
+	overflow-y: auto;
+	min-height: 0;
+	padding: 1rem;
+}
+
+/* Footer */
+.footer {
+	background-color: #3a3a3a;
+	color: #999;
+	flex-shrink: 0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+	.content {
+		margin-left: 60px;
+		/* sidebar colapsada em mobile */
+	}
+}
+
+/* Loading spinner */
+.loading-spinner {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 10px;
+	color: #3c9a3c;
+	font-size: 14px;
+}
+
+.spinner-sm {
+	width: 1rem;
+	height: 1rem;
+}
+
+/* Cards tematizados em Minecraft */
+.metrics .card {
+	background-color: #3c3c3ca1;
+	color: #f5f5f5;
+}
+
+/* Cards tematizados em Minecraft */
+.metric-card.ram {
+	background-color: #3A9A3Aa1;
+	/* grama */
+	color: #fff;
+}
+
+.metric-card.cpu {
+	background-color: #AA0000a1;
+	/* redstone */
+	color: #fff;
+}
+
+.metric-card.disk {
+	background-color: #1A0B29a1;
+	/* obsidian */
+	color: #fff;
+}
+
+.avatar {
+	width: 32px;
+	height: 32px;
+	border-radius: 50%;
+	object-fit: cover;
+}

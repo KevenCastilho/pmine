@@ -1,0 +1,14 @@
+/* ===== PLAYERS ===== */
+.players {
+	background-color: #2e2e2e;
+	color: #d9d9d9;
+}
+
+.players h6 {
+	color: #3c9a3c;
+}
+
+.player-face {
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}

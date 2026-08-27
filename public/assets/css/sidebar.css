@@ -1,0 +1,81 @@
+/* ===== SIDEBAR ===== */
+.sidebar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 220px;
+	height: 100vh;
+	background-color: #3a3a3a;
+	display: flex;
+	flex-direction: column;
+	transition: width 0.3s ease;
+	z-index: 1020;
+	flex-shrink: 0;
+}
+
+/* Cabeçalho da sidebar */
+.sidebar .brand {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 10px;
+	height: 50px;
+	background-color: #2e6b2e;
+	color: #fff;
+}
+
+/* Menu */
+.sidebar .menu {
+	display: flex;
+	flex-direction: column;
+	padding: 8px;
+}
+
+.sidebar .menu a {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px;
+	border-radius: 6px;
+	color: #d9d9d9;
+	text-decoration: none;
+}
+
+.sidebar .menu a:hover,
+.sidebar .menu a.active {
+	background-color: #2e6b2e;
+	color: #fff;
+}
+
+/* Estado colapsado */
+.sidebar.collapsed {
+	width: 60px;
+}
+
+.sidebar.collapsed .brand-text,
+.sidebar.collapsed .menu .text {
+	display: none;
+}
+
+.sidebar.collapsed .menu a {
+	justify-content: center;
+	padding: 10px 0;
+}
+
+.sidebar .brand-icon {
+	display: inline-block;
+}
+
+.sidebar .project-icon {
+	display: none;
+}
+
+.sidebar.collapsed .brand-icon,
+.sidebar.collapsed .brand-text {
+	display: none;
+}
+
+.sidebar.collapsed .project-icon {
+	display: inline-block;
+	margin-left: 4px;
+}

@@ -1,0 +1,1 @@
+powershell -Command "Compress-Archive -Path \"J:/Servidores/MINECRAFT 1.20.1 FORGE/world/*\" -DestinationPath \"C:/wamp64/www/pmine/app/../public/temp/world_download_20251209_053136.zip\" -Force"

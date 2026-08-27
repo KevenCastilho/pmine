@@ -1,0 +1,85 @@
+/* ===== TERMINAL ===== */
+.terminal-container {
+	display: flex;
+	gap: 1rem;
+}
+
+.terminal-wrapper {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+}
+
+.terminal {
+	height: 75vh;
+	max-height: 75vh;
+	max-width: 70vw;
+	overflow-y: auto;
+	overflow-x: hidden;
+	background-color: #1e1e1e;
+	border-radius: 6px;
+	padding: 10px;
+	font-family: Consolas, monospace;
+	font-size: 14px;
+	color: #cfcfcf;
+	white-space: normal;
+	word-wrap: break-word;
+}
+
+.terminal .line {
+	white-space: pre-wrap;
+}
+
+/* Cores dos níveis */
+.line.info {
+	color: #79c07a;
+}
+
+/* verde suave */
+.line.warn {
+	color: #f0b429;
+}
+
+/* âmbar */
+.line.error {
+	color: #e85d6a;
+}
+
+/* vermelho suave */
+.line.fatal {
+	color: #ff1744;
+	font-weight: 600;
+}
+
+.line.debug {
+	color: #9aa7b0;
+}
+
+.line.trace {
+	color: #7f8c8d;
+}
+
+.line.panel {
+	color: #2272db;
+	font-weight: 600;
+}
+
+/* Input do terminal */
+.terminal-input {
+	flex-shrink: 0;
+	padding: 0 10px;
+	background-color: #1c1c1c;
+	border-top: 1px solid #333;
+	align-items: center;
+}
+
+.terminal-input input {
+	background-color: transparent;
+	border: none;
+	color: #cfcfcf;
+}
+
+.terminal-input input:focus {
+	outline: none;
+	box-shadow: none;
+}
